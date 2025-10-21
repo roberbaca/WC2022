@@ -1,0 +1,65 @@
+date,home_team,away_team,neutral,stage
+2022-11-20,Qatar,Ecuador,False,Group Stage
+2022-11-21,Senegal,Netherlands,True,Group Stage
+2022-11-25,Qatar,Senegal,False,Group Stage
+2022-11-25,Netherlands,Ecuador,True,Group Stage
+2022-11-29,Ecuador,Senegal,True,Group Stage
+2022-11-29,Netherlands,Qatar,False,Group Stage
+2022-11-21,England,Iran,True,Group Stage
+2022-11-21,United States,Wales,True,Group Stage
+2022-11-25,Wales,Iran,True,Group Stage
+2022-11-25,England,United States,True,Group Stage
+2022-11-29,Wales,England,True,Group Stage
+2022-11-29,Iran,United States,True,Group Stage
+2022-11-22,Argentina,Saudi Arabia,True,Group Stage
+2022-11-22,Mexico,Poland,True,Group Stage
+2022-11-26,Poland,Saudi Arabia,True,Group Stage
+2022-11-26,Argentina,Mexico,True,Group Stage
+2022-11-30,Poland,Argentina,True,Group Stage
+2022-11-30,Saudi Arabia,Mexico,True,Group Stage
+2022-11-22,Denmark,Tunisia,True,Group Stage
+2022-11-22,France,Australia,True,Group Stage
+2022-11-26,Tunisia,Australia,True,Group Stage
+2022-11-26,France,Denmark,True,Group Stage
+2022-11-30,Australia,Denmark,True,Group Stage
+2022-11-30,Tunisia,France,True,Group Stage
+2022-11-23,Germany,Japan,True,Group Stage
+2022-11-23,Spain,Costa Rica,True,Group Stage
+2022-11-27,Japan,Costa Rica,True,Group Stage
+2022-11-27,Spain,Germany,True,Group Stage
+2022-12-01,Japan,Spain,True,Group Stage
+2022-12-01,Costa Rica,Germany,True,Group Stage
+2022-11-23,Morocco,Croatia,True,Group Stage
+2022-11-23,Belgium,Canada,True,Group Stage
+2022-11-27,Belgium,Morocco,True,Group Stage
+2022-11-27,Croatia,Canada,True,Group Stage
+2022-12-01,Croatia,Belgium,True,Group Stage
+2022-12-01,Canada,Morocco,True,Group Stage
+2022-11-24,Switzerland,Cameroon,True,Group Stage
+2022-11-24,Brazil,Serbia,True,Group Stage
+2022-11-28,Cameroon,Serbia,True,Group Stage
+2022-11-28,Brazil,Switzerland,True,Group Stage
+2022-12-02,Serbia,Switzerland,True,Group Stage
+2022-12-02,Cameroon,Brazil,True,Group Stage
+2022-11-24,Uruguay,South Korea,True,Group Stage
+2022-11-24,Portugal,Ghana,True,Group Stage
+2022-11-28,South Korea,Ghana,True,Group Stage
+2022-11-28,Portugal,Uruguay,True,Group Stage
+2022-12-02,South Korea,Portugal,True,Group Stage
+2022-12-02,Ghana,Uruguay,True,Group Stage
+2022-12-03,1A,2B,True,Round of 16
+2022-12-03,1C,2D,True,Round of 16
+2022-12-04,1D,2C,True,Round of 16
+2022-12-04,1B,2A,True,Round of 16
+2022-12-05,1E,2F,True,Round of 16
+2022-12-05,1G,2H,True,Round of 16
+2022-12-06,1F,2E,True,Round of 16
+2022-12-06,1H,2G,True,Round of 16
+2022-12-09,W49,W50,True,Quarter-finals
+2022-12-09,W53,W54,True,Quarter-finals
+2022-12-10,W51,W52,True,Quarter-finals
+2022-12-10,W55,W56,True,Quarter-finals
+2022-12-13,W57,W58,True,Semi-finals
+2022-12-14,W59,W60,True,Semi-finals
+2022-12-17,L61,L62,True,Third place
+2022-12-18,W61,W62,True,Final
